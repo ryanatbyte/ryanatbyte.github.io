@@ -25,6 +25,7 @@
 			
 			
 			
+			
 			/*main styles */
 			body{
 				max-width: 1440px;
@@ -34,6 +35,7 @@
 				background:  var(--bg-color, #1e1e1e);
 				color: var(--text-color, #bbb);
 				font-size: 16px;
+				width: 100%
 			}
 			* {
 			    cursor: url("/assets/nyan-cursor.png"), auto;
@@ -190,6 +192,14 @@
                 }
             }
 			
+			/*Mobile phone styling changes*/
+			@media only screen and (max-width: 600px) {
+				body {
+					font-size: 32px;
+					padding: 20px 30px;
+				}
+			}
+			
 
 		</style>
 	</head>
@@ -203,10 +213,10 @@
 			where I've learned many things, grew greatly, and will always be remember my time at such an interesting 
 			place with diverse and exciting projects!
 		</p>
-		<p>Presently, I am investigating and searching for ways to combine my extensive professional web-related experience 
-			with knowledge and experiences I gained in obtaining my Bachelors of Science in Applied Math, Engineering, and Physics degree
+		<p>Presently, I am hunting for ways to advance (what I believe to be) worthy causes and endeavors and replace the problems of the world with better problems using the combination of my extensive professional web-related experience, 
+			knowledge and understanding I gained in obtaining my Bachelors of Science in Applied Math, Engineering, and Physics degree
 			(with a Computer Science minor-equivalent) from University of Wisconsin - Madison [mostly Electrical, Computer, and Software, splash of Mechanical for the engineering], 
-			and life-experiences in a variety of other disciplines and topics to more fully utilize my abilities to further what I believe to be worthy causes and endeavors.
+			and life-experiences and hobbies in a variety of other disciplines and topics.
 		</p>
 		<hr/>
 		<p><strong>If you have questions about me from the perspective of an employer, my supervisor and project manager Michael at ByteStudios has generously extended his willingness to have a chat about why I am awesome and any other questions or concerns you may have!  You can setup a time with him at <button class="email-placeholder m">[NO JS PLACEHOLDER]</button> or ask me to be the liason at <button class="email-placeholder r">[NO JS PLACEHOLDER]</button></strong></p>
@@ -218,7 +228,7 @@
 			</h3>
 			<p>I want to be a valued and useful member of a cooperative team where I can do some combination of:
 				<ul>
-					<li>leverage my cross-disciplinarly Engineering, Software, Math, and Physics background</li>
+					<li>leverage my cross-disciplinary  Engineering, Software, Math, and Physics background</li>
 					<li>work on something cool, impactful, and/or useful in the broad fields of my interests and expertise</li>
 					<li>have the opportunity to learn and grow especially when it is towards my long-term goals</li> 
 					<li>work for an ethical company or group striving towards societal-positive contributions</li>
@@ -272,23 +282,24 @@
 				<p>At Byte, I had the opportunity to achieve these objectives on a variety of projects.  These are some of the most noteworthy:  
 				
 					<ul>
-						<li><strong><a href="https://collata.site" target="_blank">Collata CMS</a></strong>: involvement in much of the  redesign to modularly upgrade the usability, portability, security, effectiveness, and usefulness for everyone of our proprietary CMS.  
-						Additionally, I got to aid with the design and implementation of a system by which we can convert portions of our proprietary codebase to a planned open-source version release of CollataCMS.  
-						Further, there are API transcription/translation utilities for a variety of library third-party resources (events, catalog, etc.) that are at various levels of completion for which I have been a primary contributor </li>
-						<li><strong><a href="https://collata.site/signup" target="_blank">Collata Signup System</a></strong>: greatly contribute to a mostly-automated beta method people can use to sign up, test, and experience a new Byte site on their own</li>
-		
-						<li><strong><a href="https://cedarburglibrary.org/spaces/" target="_blank">Spaces System </a></strong>: create the full stack of our very own portable, proprietary beta spaces management system to fullfill varying needs of multiple clients</li>
-						
-						<li><strong><a href="https://www.mpl.org/listening-to-mitchell/" target="_blank">Listening to Mitchell </a></strong>:
+						<li><strong><a href="https://www.mpl.org/listening-to-mitchell/" target="_blank">Millwauke Public Library -- Listening to Mitchell  </a></strong>:
 							A fully interactive experience using ThreeJS recreating a facsimile of the original public art project done in 2014 by artists Sonja Thomsen and Adam Carr
 							including audio, pictures, video, animations, a 3D model recreation of the relevant portions of Mitchell St. featuring a reactive and stimulating rendition of the exhibition 
 							and other site visitors' journeys, and an additional story sharing for visitors of the site to view each other and add new ones</li>
 						
-						<li><strong><a href="https://celr.mcw.edu" target="_blank">MCW Community Engagement Learning Repository  </a></strong>: one of my first projects with Byte, I got to craft most aspects of a system designed to upload, manage, view, and publically share connected topical documents by  Medical professional users and admins for the Medical College of Wisconsin. This included condensed information designs, intuitive forms, normalized backend data storage and statistics tracking, and a flexible and powerful search.</li>
+						<li><strong><a href="https://celr.mcw.edu" target="_blank">Medical College of Wisconsin -- Community Engagement Learning Repository  </a></strong>: one of my first projects with Byte, I got to craft most aspects of a system designed to upload, manage, view, and publically share connected topical documents by  Medical professional users and admins for the Medical College of Wisconsin. This included condensed information designs, intuitive forms, normalized backend data storage and statistics tracking, and a flexible and powerful search.</li>
 						
-						<li><strong><a href="https://www.argomaps.org" target="_blank">American Revolutionary Geographies Online (ARGO)</a></strong>: a project of translating historical maps to their location and size on a modern, interactive, searchable Mercator projection</li>
+						<li><strong><a href="https://www.argomaps.org" target="_blank">George Washington Presidental Library at Mt. Vernon -- American Revolutionary Geographies Online (ARGO)</a></strong>: a project of translating historical maps to their location and size on a modern, interactive, searchable Mercator projection</li>
 						
-						<li><strong><a href="https://cateringworks.com" target="_blank">CateringWorks </a></strong>: where I got to learn, experiment, and implement with different interactive and reactive interface elements and visual designs </li>
+						<li><strong><a href="https://collata.site" target="_blank">Collata CMS</a></strong>: involvement in much of the  redesign to modularly upgrade the usability, portability, security, effectiveness, and usefulness for everyone of our proprietary CMS.  
+						Additionally, I got to aid with the design and implementation of a system by which we can convert portions of our proprietary codebase to a planned open-source version release of CollataCMS.  
+						Further, there are API transcription/translation utilities for a variety of library third-party resources (events, catalog, etc.) that are at various levels of completion for which I have been a primary contributor </li>
+						
+						<li><strong><a href="https://collata.site/signup" target="_blank">Collata Signup System</a></strong>: greatly contribute to a mostly-automated beta method people can use to sign up, test, and experience a new Byte site on their own</li>
+		
+						<li><strong><a href="https://cedarburglibrary.org/spaces/" target="_blank">Spaces System deployable application</a></strong>: create the full stack of our very own portable, proprietary beta spaces management system to fullfill varying needs of multiple clients</li>
+						
+						<li><strong>Fancy animations and visual constructions at<a href="https://cateringworks.com" target="_blank">CateringWorks </a></strong>: where I got to learn, experiment, and implement with different interactive and reactive interface elements and visual designs while working closely with our design team </li>
 						
 						<li><strong>Email Processing System Updates for <a href="https://outpost.coop" target="_blank">Outpost Coop</a></strong>: closely worked with Outpost IT staff to provide surgical updates to depreciating Outlook email APIs, admin interfaces, and form security and auditing</li>
 						
@@ -296,6 +307,8 @@
 						
 						<li><strong>Admin and User system rework </strong>: revised the old Admin and old site user systems to be in line with security standards and altered feature-set needs such as more granular permissioning</li>
 
+						<li><strong><a href="https://www.abkids.org/" target="_blank" >Above and Beyond Children's Museum</a> Veternary Exhibit</strong>: 
+							created the physical and software for veternary stations where children examine and try to diagnose their animal, along with a final review and picture run using technologies like RFID, Arduino PLC, and a thermal printer   </li>
 
 					</ul>
 
@@ -364,6 +377,7 @@
 		</section>
 		
 		<!-- <section class="demos">
+			<h2>Demos and Personal Projects</h2>
 			<h3>C++  using <a href="https://emscripten.org">emscripten </a> compiled to WebAssembly</h3>
 			<iframe allow="autoplay; fullscreen *;gamepad;xr; cross-origin-isolated; web-share" 
 				allowtransparency="true" webkitallowfullscreen="true" mozallowfullscreen="true" msallowfullscreen="true" 
