@@ -3,6 +3,7 @@
 	<!-- Hello little spy, enjoy your visit! -->
 	<head>
 		<title>ryanatbyte.github.io About me</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--so that mobile respects media queries -->
 		<link rel="shortcut icon" href="/assets/favicon.svg?v0" type="image/x-icon" />
 		<style>
 			/* var setup */
@@ -24,7 +25,10 @@
 			}
 			
 			
-			
+			html {
+				max-width: 1440px;
+				margin: 0 auto;
+			}
 			
 			/*main styles */
 			body{
@@ -35,7 +39,7 @@
 				background:  var(--bg-color, #1e1e1e);
 				color: var(--text-color, #bbb);
 				font-size: 16px;
-				width: 100%
+				/*width: 100%*/
 			}
 			* {
 			    cursor: url("/assets/nyan-cursor.png"), auto;
@@ -192,10 +196,11 @@
                 }
             }
 			
-			/*Mobile phone styling changes*/
+			/* Mobile phone styling changes */
 			@media only screen and (max-width: 600px) {
+			
 				body {
-					font-size: 32px;
+					/*font-size: 32px;*/
 					padding: 20px 30px;
 				}
 			}
@@ -209,8 +214,8 @@
 		<h2 class="js-hidden startup-shake">Disclaimer: this page is best experienced with JavaScript enabled!</h2> 
 		<h3 class="startup-shake">Disclaimer: this portfolio site is still in development (particularly stylization)!</h3> 
 		<p>This page serves primarily as a quick summary, and a link tree home about me and my public cyberspace coding and professional life.</p>
-		<p>I started my career life at <a href="https://bytestudios.com" target="_blank">Bytestudios</a> in 2018
-			where I've learned many things, grew greatly, and will always be remember my time at such an interesting 
+		<p>I started my career life at <a href="https://bytestudios.com" target="_blank">Byte</a> in 2018
+			where with the help of our excellent team, I've  grown, learned,  while working with , and will always be remember my time at such an interesting 
 			place with diverse and exciting projects!
 		</p>
 		<p>Presently, I am hunting for ways to advance (what I believe to be) worthy causes and endeavors and replace the problems of the world with better problems using the combination of my extensive professional web-related experience, 
